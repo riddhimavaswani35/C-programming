@@ -1,0 +1,40 @@
+
+#include<stdio.h>
+void main()
+{
+    int arr[10];
+    int N = 10, n = 0, i, j, num, dup, c;
+    printf("Enter 10 Unique Elements -- \n\n");
+    while(n < N){
+        printf("Element %d -- ", n + 1);
+        scanf("%d", &num);
+        dup = 0;
+        for(i = 0 ; i < n ; i++){
+            if(arr[i] == num){
+                dup = 1;
+                break;
+            }
+        }
+        if(dup == 1)
+            printf("Element %d is already in the array. Please enter a different element.\n", num);
+        else
+            arr[n++] = num;
+    }
+    printf("\nArray Elements are -- \n\n");
+    for(i = 0 ; i < N ; i++){
+        printf("%d ", arr[i]);
+    }
+    printf("\n\nPrime Elements are -- \n\n");
+    for(i = 0 ; i < N ; i++){
+        c = 0;
+        j = 2;
+        while(j <= arr[i]){
+            if(arr[i] % j == 0)
+                c++;
+            j++;
+        }
+        if(c == 1)
+            printf("%d ", arr[i]);
+    }
+    printf("\n");
+}
