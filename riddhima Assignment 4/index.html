@@ -1,0 +1,192 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Business Card</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+<style>
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #e8eaed;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    /* Outer wrapper for the gradient border */
+    .card-border {
+      padding: 4px;
+      border-radius: 22px;
+      background: linear-gradient(135deg, #1a23e8, #00d2ff);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    }
+
+    /* Main white card container */
+    .card {
+      width: 390px;
+      background-color: #ffffff;
+      border-radius: 18px;
+      padding: 45px 30px;
+      text-align: center;
+    }
+
+    /* Circular RV Avatar */
+    .avatar {
+      width: 95px;
+      height: 95px;
+      margin: 0 auto 22px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #0033cc, #00d4ff);
+      color: #ffffff;
+      font-size: 32px;
+      font-weight: bold;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      letter-spacing: 1px;
+    }
+
+    /* Name & Title */
+    .name {
+      font-size: 26px;
+      font-weight: bold;
+      color: #111111;
+      margin-bottom: 8px;
+    }
+
+    .role {
+      font-size: 13px;
+      font-weight: bold;
+      color: #7c3aed;
+      letter-spacing: 0.8px;
+      margin-bottom: 28px;
+    }
+
+    /* Action Buttons Row */
+    .actions {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 30px;
+    }
+
+    .action-btn {
+      width: 85px;
+      padding: 14px 10px;
+      background-color: #f3f4f6;
+      border-radius: 12px;
+      text-decoration: none;
+      color: #111111;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    /* Light Purple Hover Background for All Buttons */
+    .action-btn:hover {
+      color:blueviolet;
+      transform: translateY(-3px);
+      box-shadow: 0 6px 15px rgba(124, 58, 237, 0.15);
+    }
+
+    /* Icon Base & Hover Animation */
+    .action-btn i {
+      font-size: 16px;
+      transition: transform 0.25s ease, color 0.25s ease;
+    }
+
+    .action-btn:hover i {
+      transform: scale(1.25) rotate(-6deg);
+      color: #7c3aed;
+    }
+
+    .fa-phone {
+      color: #7c3aed;
+    }
+
+    .fa-envelope {
+      color: #8b5cf6;
+    }
+
+    .fa-whatsapp {
+      color: #8b5cf6;
+      font-size: 18px;
+    }
+
+    .action-btn span {
+      font-size: 13px;
+      font-family: Georgia, 'Times New Roman', serif;
+      transition: color 0.25s ease;
+    }
+
+    .action-btn:hover span {
+      color: #5b21b6;
+    }
+
+    /* Location and Website Footer */
+    .footer-info {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 13px;
+      color: #222222;
+      line-height: 1.5;
+    }
+
+    .footer-info a {
+      color: #222222;
+      text-decoration: none;
+    }
+
+    .footer-info a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card-border">
+    <div class="card">
+      <!-- Initials Circle -->
+      <div class="avatar">RV</div>
+
+      <!-- Name & Role -->
+      <h1 class="name">Riddhima vaswani</h1>
+      <p class="role">WEB DEVELOPER</p>
+
+      <!-- Contact Buttons -->
+      <div class="actions">
+        <a href="tel:+910000000000" class="action-btn">
+          <i class="fa-solid fa-phone"></i>
+          <span>Call</span>
+        </a>
+
+        <a href="mailto:example@email.com" class="action-btn">
+          <i class="fa-solid fa-envelope"></i>
+          <span>Mail</span>
+        </a>
+
+        <a href="https://wa.me" target="_blank" class="action-btn">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>Whatsapp</span>
+        </a>
+      </div>
+
+      <!-- Address & Website -->
+      <div class="footer-info">
+        <p>Ajmer, Rajasthan, India</p>
+        <p><a href="https://riddhimvavaswani.dev" target="_blank">www.Riddhimvavaswani.dev</a></p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

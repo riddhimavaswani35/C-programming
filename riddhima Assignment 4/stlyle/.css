@@ -1,0 +1,105 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: #ffffff;
+            min-height: 100vh;
+            padding: 40px 45px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 16px;
+            color: #cbd5e1;
+        }
+
+        .container {
+            display: flex;
+            gap: 45px;
+            align-items: flex-start;
+        }
+
+        .sidebar {
+            width: 260px;
+            flex-shrink: 0;
+            max-height: 75vh;
+            overflow-y: auto;
+            padding-right: 8px;
+        }
+
+        /* Custom Scrollbar for Program List */
+        .sidebar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .sidebar::-webkit-scrollbar-thumb {
+            background-color: #334155;
+            border-radius: 4px;
+        }
+
+        .sidebar h2 {
+            font-size: 22px;
+            margin-bottom: 18px;
+            font-weight: 700;
+        }
+
+        .program-btn {
+            display: block;
+            width: 100%;
+            background-color: #334155;
+            color: #f8fafc;
+            border: none;
+            border-radius: 6px;
+            padding: 13px 18px;
+            margin-bottom: 12px;
+            font-size: 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        .program-btn:hover,
+        .program-btn.active {
+            background-color: #475569;
+        }
+
+        .content {
+            flex-grow: 1;
+            padding-top: 5px;
+        }
+
+        .content h2 {
+            font-size: 20px;
+            margin-bottom: 20px;
+            font-weight: 600;
+            line-height: 1.5;
+            color: #f8fafc;
+        }
+
+        .code-box {
+            display: none;
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            padding: 25px;
+            font-family: 'Consolas', 'Courier New', monospace;
+            font-size: 15px;
+            line-height: 1.6;
+            color: #e2e8f0;
+            white-space: pre-wrap;
+            overflow-x: auto;
+        }
